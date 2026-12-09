@@ -11,6 +11,8 @@ Unreal Engine Plugin for loading glTF files at runtime (supports UE >= 4.25 and 
 - For Draco support you can install [glTFRuntimeDraco](https://github.com/rdeioris/glTFRuntimeDraco) 
 
 
+- [Runtime Gaussian splat GLB import for UE 5.9](Extras/glTFRuntimeGaussianSplat/README.md) (`KHR_gaussian_splatting`)
+
 ### Support us
 To support our development, you can [buy glTFRuntime](https://www.unrealengine.com/marketplace/en-US/product/gltfruntime) on the Unreal Marketplace, or become [a patron](https://www.patreon.com/rdeioris)
 

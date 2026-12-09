@@ -1,0 +1,118 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "KHR_gaussian_splatting"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "mode": 0,
+          "indices": 5,
+          "attributes": {
+            "POSITION": 0,
+            "KHR_gaussian_splatting:ROTATION": 1,
+            "KHR_gaussian_splatting:SCALE": 2,
+            "KHR_gaussian_splatting:OPACITY": 3,
+            "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4
+          },
+          "extensions": {
+            "KHR_gaussian_splatting": {
+              "kernel": "ellipse",
+              "colorSpace": "srgb_rec709_display"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 76,
+      "uri": "data:application/octet-stream;base64,AACAPwAAAEAAAEBAAAAAfxAnIE4wdRkAzczMPc3MTD6amZk+AACAQAAAoEAAAMBAAAAAfwCA//8AIIAAzczMPgAAAD+amRk/AQABAA=="
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "byteStride": 36
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 3
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3",
+      "min": [
+        1,
+        2,
+        3
+      ],
+      "max": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 12,
+      "componentType": 5120,
+      "normalized": true,
+      "count": 2,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 16,
+      "componentType": 5123,
+      "normalized": true,
+      "count": 2,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 22,
+      "componentType": 5121,
+      "normalized": true,
+      "count": 2,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 24,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5121,
+      "count": 3,
+      "type": "SCALAR"
+    }
+  ]
+}
